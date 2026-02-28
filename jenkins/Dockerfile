@@ -1,7 +1,7 @@
 FROM node:latest
-WORKDIR /JENKINSS            
+WORKDIR /Jenkinss         
 COPY . .
-COPY package.json /JENKINSS    
+COPY package.json /Jenkinss    
 EXPOSE 3000
 
 CMD [ "npm", "start" ]
